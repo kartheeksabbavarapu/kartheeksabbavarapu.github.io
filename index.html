@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kartheek Sabbavarapu – Network security engineer and security consultant</title>
+<meta name="description" content="Security consultant (risk management) and network security engineer in Hyderabad. CRISC, PCNSE and CCNA certified. NIST, CIS, Splunk, Palo Alto, Cisco, Zscaler.">
+<meta name="claude:search" content="Hacker-terminal styled professional portfolio of Kartheek Sabbavarapu, a network security engineer and security consultant in Hyderabad with CRISC, PCNSE and CCNA certifications, NIST and CIS control remediation, Splunk SIEM and IAM/PAM experience. Has an interactive command terminal, an animated network path from internet to data center, experience log, credentials and contact. Resembles a security operations console resume site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Kartheek Sabbavarapu – Security consultant and network security engineer">
+<meta property="og:description" content="Security consultant (risk management) and network security engineer in Hyderabad. CRISC, PCNSE and CCNA certified. NIST, CIS, Splunk, Palo Alto, Cisco, Zscaler.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Kartheek Sabbavarapu","jobTitle":"Security consultant, risk management","worksFor":{"@type":"Organization","name":"Verizon"},"address":{"@type":"PostalAddress","addressLocality":"Hyderabad","addressRegion":"Telangana","addressCountry":"IN"},"sameAs":["https://www.linkedin.com/in/kartheeksabbavarapu-28a9891b5"],"knowsAbout":["Network security","Risk management","Palo Alto firewalls","Zscaler","Splunk SIEM","NIST and CIS controls","IAM and PAM"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--gd:#03130a;--nf:#0a1a11;--ib:#0a150e;--glow:#39ff8866;--bgrgb:4,8,6;--rain:#39ff88;--bg:#040806;--panel:#08110c;--line:#15301f;--ink:#d8f5e3;--muted:#7fa38d;--g:#39ff88;--a:#ffb000;--c:#38e1ff;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.06rem/1.65 "IBM Plex Sans",system-ui,sans-serif;overflow-x:hidden}
+canvas#rain{position:fixed;inset:0;width:100%;height:100%;z-index:0;opacity:.14;pointer-events:none}
+.wrap{position:relative;z-index:1;max-width:1040px;margin:0 auto;padding:0 20px 60px}
+.mono,h1,h2,h3,.cmd,.top{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace}
+a{color:var(--g)}
+:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid var(--line);font-size:.88rem}
+.top .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--g);box-shadow:0 0 10px var(--g);margin-right:8px;animation:p 2s infinite}
+@keyframes p{50%{opacity:.35}}
+.top nav a{color:var(--muted);text-decoration:none;margin-left:18px}.top nav a:hover{color:var(--g)}
+.hero{padding:46px 0 22px}
+.hero h1{font-size:clamp(2.1rem,5.6vw,3.7rem);line-height:1.08;margin:0 0 10px;font-weight:800;letter-spacing:-.02em}
+.hero h1 span{color:var(--g)}
+.hero .lead{font-size:1.2rem;color:var(--muted);max-width:40em;margin:0 0 22px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 20px;font:600 .95rem "JetBrains Mono",monospace;text-decoration:none;border:1px solid var(--g);color:var(--g);border-radius:4px;transition:background .2s,color .2s,box-shadow .2s}
+.btn:hover,.btn.p{background:var(--g);color:var(--gd);box-shadow:0 0 22px var(--glow)}
+.btn.p:hover{background:transparent;color:var(--g)}
+.win{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:30px}
+.bar{display:flex;gap:7px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line);font:.8rem "JetBrains Mono",monospace;color:var(--muted)}
+.bar i{width:10px;height:10px;border-radius:50%;background:#26402f}
+.bar span{margin-left:8px}
+#out{padding:14px 18px;font:.95rem/1.6 "JetBrains Mono",monospace;min-height:210px;max-height:380px;overflow:auto;white-space:pre-wrap;word-break:break-word}
+#out .p{color:var(--g)}#out .k{color:var(--a)}#out .m{color:var(--muted)}#out .c{color:var(--c)}
+.in{display:flex;gap:8px;align-items:center;padding:10px 18px;border-top:1px solid var(--line);font:.95rem "JetBrains Mono",monospace}
+.in label{color:var(--g)}
+.in input{flex:1;background:none;border:0;color:var(--ink);font:inherit;outline:0;min-width:0}
+.in:focus-within{box-shadow:inset 0 0 0 1px var(--g)}
+.quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.quick button{background:none;border:1px solid var(--line);color:var(--muted);padding:5px 12px;border-radius:4px;font:.82rem "JetBrains Mono",monospace;cursor:pointer}
+.quick button:hover{border-color:var(--g);color:var(--g)}
+h2{font-size:1.25rem;margin:64px 0 6px;color:var(--g);font-weight:600}
+h2::before{content:"$ ";color:var(--muted)}
+.sub{color:var(--muted);margin:0 0 22px}
+.path{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px}
+.path svg{width:100%;height:auto;display:block}
+.path .ln{stroke:var(--line);stroke-width:2}
+.path g.n{cursor:pointer}
+.path g.n rect{fill:var(--nf);stroke:var(--g);stroke-width:1.5;rx:6;transition:fill .2s}
+.path g.n text{fill:var(--ink);font:600 12px "JetBrains Mono",monospace;text-anchor:middle;pointer-events:none}
+.path g.n.on rect,.path g.n:hover rect{fill:var(--g)}
+.path g.n.on text,.path g.n:hover text{fill:var(--gd)}
+.path .pk{fill:var(--a)}
+#info{margin-top:14px;padding:14px 16px;border-left:3px solid var(--a);background:var(--ib)}
+#info b{color:var(--a);font-family:"JetBrains Mono",monospace}
+#info ul{margin:8px 0 0;padding-left:20px;color:var(--ink)}
+.log{border-left:1px solid var(--line);margin-left:6px}
+.job{position:relative;padding:0 0 28px 26px}
+.job::before{content:"";position:absolute;left:-6px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--g)}
+.job.now::before{background:var(--g);box-shadow:0 0 12px var(--g)}
+.job h3{margin:0;font-size:1.1rem;font-weight:600}
+.job .meta{font:.85rem "JetBrains Mono",monospace;color:var(--a);margin:3px 0 8px}
+.job p{margin:0;max-width:42em;color:var(--ink)}
+.job ul{margin:6px 0 0;padding-left:20px;max-width:46em}.job li{margin:5px 0}
+.creds{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.cred{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px;transition:transform .2s,border-color .2s}
+.cred:hover{transform:translateY(-4px);border-color:var(--g)}
+.cred b{display:block;font:800 1.5rem "JetBrains Mono",monospace;color:var(--g)}
+.cred span{color:var(--muted);font-size:.92rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.tags span{border:1px solid var(--line);border-radius:4px;padding:4px 11px;font:.85rem "JetBrains Mono",monospace;color:var(--ink)}
+footer{margin-top:60px;border-top:1px solid var(--line);padding-top:22px;color:var(--muted);font:.85rem "JetBrains Mono",monospace}
+@media (max-width:760px){.top nav{display:none}}
+html[data-pal="ice"]{--bg:#050a12;--panel:#0a131f;--line:#16304a;--ink:#dcecff;--muted:#7f9fc0;--g:#38e1ff;--c:#39ff88;--gd:#03121a;--nf:#0a1824;--ib:#0a1420;--glow:#38e1ff66;--bgrgb:5,10,18;--rain:#38e1ff}
+html[data-pal="violet"]{--bg:#08050f;--panel:#110b1e;--line:#2b1d4a;--ink:#eadcff;--muted:#a08fc4;--g:#b388ff;--a:#ff5ccf;--c:#5cf2ff;--gd:#12071f;--nf:#1a1030;--ib:#150c26;--glow:#b388ff66;--bgrgb:8,5,15;--rain:#b388ff}
+.pal{display:flex;gap:8px;align-items:center}
+.pal button{width:22px;height:22px;border-radius:50%;border:2px solid var(--line);cursor:pointer;padding:0;transition:transform .2s,border-color .2s}
+.pal button:hover{transform:scale(1.15)}
+.pal button[aria-pressed="true"]{border-color:var(--ink);box-shadow:0 0 12px var(--glow)}
+body::after{content:"";position:fixed;inset:0;z-index:2;pointer-events:none;background:repeating-linear-gradient(to bottom,transparent 0 3px,rgba(0,0,0,.18) 3px 4px);opacity:.35}
+body::before{content:"";position:fixed;left:0;right:0;top:-160px;height:160px;z-index:2;pointer-events:none;background:linear-gradient(to bottom,transparent,var(--glow),transparent);opacity:.13;animation:beam 9s linear infinite}
+@keyframes beam{to{transform:translateY(calc(100vh + 320px))}}
+#glow{position:fixed;left:0;top:0;width:380px;height:380px;margin:-190px 0 0 -190px;border-radius:50%;background:radial-gradient(circle,var(--glow),transparent 65%);opacity:.14;pointer-events:none;z-index:0;transform:translate(-999px,-999px)}
+.tick{position:relative;z-index:1;overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--panel);font:600 .78rem "JetBrains Mono",monospace;color:var(--muted);white-space:nowrap}
+.tk{display:inline-block;padding:7px 0;animation:tk 38s linear infinite}
+.tk span{padding-right:0}
+@keyframes tk{to{transform:translateX(-50%)}}
+.glitch{display:inline-block;position:relative}
+.glitch::before,.glitch::after{content:attr(data-t);position:absolute;left:0;top:0;opacity:0;overflow:hidden}
+.glitch::before{color:var(--c);animation:gl1 6s infinite}
+.glitch::after{color:var(--a);animation:gl2 6s infinite}
+@keyframes gl1{0%,91%,100%{opacity:0}92%{opacity:.85;transform:translate(-4px,0);clip-path:inset(15% 0 60% 0)}95%{opacity:.85;transform:translate(3px,0);clip-path:inset(55% 0 20% 0)}97%{opacity:0}}
+@keyframes gl2{0%,92%,100%{opacity:0}93%{opacity:.85;transform:translate(4px,0);clip-path:inset(60% 0 10% 0)}96%{opacity:.85;transform:translate(-3px,0);clip-path:inset(10% 0 65% 0)}98%{opacity:0}}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none;transition:opacity .6s,transform .2s,border-color .2s}
+.in input,.cmd{caret-color:var(--g)}
+@media (prefers-reduced-motion:reduce){*::before,*::after{animation:none!important}.rv{opacity:1;transform:none}.tk{animation:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{canvas,.win,.quick,.top nav,.pal,.tick,#glow{display:none}body::before,body::after{display:none}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<canvas id="rain" aria-hidden="true"></canvas>
+<div id="glow" aria-hidden="true"></div>
+<div class="wrap">
+<div class="top"><span><i class="dot"></i>Open to opportunities · Hyderabad, India</span><nav><a href="#terminal">Terminal</a><a href="#path">Defense path</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></nav><div class="pal" role="group" aria-label="Color theme"><button type="button" data-p="matrix" aria-label="Matrix green" aria-pressed="true" style="background:#39ff88"></button><button type="button" data-p="ice" aria-label="Ice blue" aria-pressed="false" style="background:#38e1ff"></button><button type="button" data-p="violet" aria-label="Violet" aria-pressed="false" style="background:#b388ff"></button></div></div>
+
+<div class="tick" aria-hidden="true"><div class="tk"><span>PALO ALTO // ZSCALER ZIA·ZPA // SPLUNK SIEM // NIST // CIS // IAM·PAM // TENABLE // CISCO ACI // FORTIGATE // CRISC // PCNSE // CCNA // &nbsp;</span><span>PALO ALTO // ZSCALER ZIA·ZPA // SPLUNK SIEM // NIST // CIS // IAM·PAM // TENABLE // CISCO ACI // FORTIGATE // CRISC // PCNSE // CCNA // &nbsp;</span></div></div>
+<main>
+<div class="hero">
+<h1>Kartheek<br><span class="glitch" data-t="Sabbavarapu">Sabbavarapu</span></h1>
+<p class="lead">Enterprise security and risk management professional with 5.5+ years across Verizon, Cognizant and TCS. CRISC, PCNSE and CCNA certified, with hands-on depth in NIST and CIS control remediation, IAM and PAM, Splunk SIEM, Palo Alto, Cisco and Zscaler.</p>
+<div class="btns"><a class="btn p" href="mailto:karthik95054@gmail.com">Contact me</a><a class="btn" href="https://www.linkedin.com/in/kartheeksabbavarapu-28a9891b5" rel="noopener">LinkedIn</a></div>
+
+<div class="win" id="terminal">
+<div class="bar"><i></i><i></i><i></i><span>kartheek@secops: ~</span></div>
+<div id="out" role="log" aria-live="polite"></div>
+<form class="in" id="f" autocomplete="off"><label for="cmd">$</label><input id="cmd" class="cmd" type="text" spellcheck="false" autocapitalize="off" aria-label="Type a command, for example help"></form>
+</div>
+<div class="quick" id="quick"></div>
+</div>
+
+<h2 id="path">trace --path internet:datacenter</h2>
+<p class="sub">How traffic is protected on its way in, and where my work sits. Select a stage.</p>
+<div class="path">
+<svg viewBox="0 0 780 150" role="group" aria-label="Network path with five stages">
+<line class="ln" x1="70" y1="75" x2="710" y2="75"/><g id="nodes"></g><g id="pk"></g>
+</svg>
+<div id="info"></div>
+</div>
+
+<h2>./impact --summary</h2>
+<p class="sub">Selected scope from my roles.</p>
+<div class="creds">
+<div class="cred"><b>5.5+</b><span>years across Verizon, Cognizant and TCS</span></div>
+<div class="cred"><b>200+</b><span>projects with connectivity established and maintained at TCS</span></div>
+<div class="cred"><b>15-20</b><span>NIST and CIS core security fundamentals remediated at Verizon</span></div>
+<div class="cred"><b>4</b><span>Palo Alto models managed: PA-220, PA-440, PA-3220, PA-5410</span></div>
+</div>
+
+<h2 id="experience">cat experience.log</h2>
+<p class="sub">Three roles in 5.5+ years, moving from network operations toward enterprise security and risk.</p>
+<div class="log">
+<div class="job now"><h3>Security consultant, risk management</h3><div class="meta">Verizon · Oct 2025 to present · Hyderabad</div><ul><li>Engineered fixes across application, OS and infrastructure layers against 15 to 20 NIST and CIS core security fundamentals, driving remediation, GRC compliance and audit readiness.</li><li>Designed remediation for user and privileged access, service accounts, MFA and password policies to remove excessive permissions in hybrid environments.</li><li>Configured Splunk SIEM log pipelines, alert rules and dashboards to close logging and visibility gaps across applications, servers and network devices.</li><li>Defined automation use cases for missing-log alerts (Splunk, HPSA, HPNA) and automated password rotation across servers and network devices.</li><li>Validated Tenable scan findings, prioritized risk, and drove OS and service hardening and patching within SLA.</li><li>Ran firewall rule reconciliation and access control remediation across network devices, firewalls and multi-cloud platforms to reduce the attack surface.</li></ul></div>
+<div class="job"><h3>Network security engineer and tech lead</h3><div class="meta">Cognizant · Mar 2024 to Oct 2025 · Client: Fortrea</div><ul><li>Managed Palo Alto firewalls and Zscaler ZIA and ZPA to enforce traffic, access and security policies.</li><li>Configured Cisco switches, Cisco ACI and Efficient IP (DNS, DHCP, IPAM) for the data center and core.</li><li>Led end-to-end infrastructure projects from planning to execution, maintaining HLD and LLD diagrams, while building new project infrastructure and running migrations.</li><li>Ran vulnerability assessments and network audits, and implemented remediation.</li><li>Monitored with SolarWinds, managed incidents in ServiceNow, and mentored junior engineers.</li></ul></div>
+<div class="job"><h3>Network administrator</h3><div class="meta">Tata Consultancy Services · Jul 2021 to Mar 2024</div><ul><li>Worked with the architecture team on end-to-end topologies for new buildings and client ODCs, and established and maintained connectivity across 200+ projects.</li><li>Managed Cisco switches, Cisco and FortiGate firewalls and Palo Alto NGFW: zones, Vsys, site-to-site VPNs, NAT and PAT, HA, URL filtering, threat prevention and WildFire.</li><li>Troubleshot Zscaler ZIA and ZPA, VLANs, inter-VLAN routing, EIGRP and OSPF, with exposure to SD-WAN, AWS, VMware and F5 load balancers.</li><li>Executed hardware replacements and IOS and PAN-OS upgrades under strict change management.</li><li>Handled network and security audits and vulnerability assessments with closure within SLA, coordinating with Cisco TAC and ISPs.</li></ul></div>
+</div>
+
+<h2 id="credentials">ls credentials/</h2>
+<p class="sub">Certifications and accreditations.</p>
+<div class="creds">
+<div class="cred"><b>CRISC</b><span>Certified in Risk and Information Systems Control</span></div>
+<div class="cred"><b>PCNSE</b><span>Palo Alto Networks Certified Network Security Engineer</span></div>
+<div class="cred"><b>CCNA</b><span>Cisco Certified Network Associate, 200-301</span></div>
+<div class="cred"><b>SASE</b><span>SASE Accreditation</span></div>
+<div class="cred"><b>API</b><span>API security fundamentals</span></div>
+<div class="cred"><b>AI</b><span>AI Fundamentals</span></div>
+</div>
+<p class="sub" style="margin-top:26px">Education: BCA (Bachelor of Computer Applications), Aditya Degree College, Andhra University (2018 to 2021).</p>
+
+<h2>grep -r "skills" ./</h2>
+<div class="tags" id="tags"></div>
+
+<h2 id="contact">./contact.sh</h2>
+<p class="sub">Open to conversations about network security, risk management and security roles.</p>
+<div class="btns"><a class="btn p" href="mailto:karthik95054@gmail.com">karthik95054@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/kartheeksabbavarapu-28a9891b5" rel="noopener">linkedin.com/in/kartheeksabbavarapu</a></div>
+</main>
+<footer>© <span id="yr"></span> Kartheek Sabbavarapu · last updated <span id="upd"></span></footer>
+</div>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+var STAGES=[
+["Internet","Where untrusted traffic starts","Policies and inspection are designed with this entry point in mind.",["NIST and CIS control assessments","Vulnerability assessments (Tenable)","Security policy implementation"]],
+["Zscaler / SASE","Cloud-delivered secure access","Secure access for users and traffic leaving the network.",["Zscaler ZIA and ZPA","Zero Trust architecture","SASE accreditation"]],
+["Palo Alto firewall","Perimeter and policy enforcement","The core of my day-to-day work, from policy to resilience.",["Palo Alto NGFW (PCNSE)","FortiGate and Cisco firewalls","Firewall rule reconciliation","Site-to-site VPN, NAT and PAT, HA","URL filtering, threat prevention, WildFire"]],
+["Cisco core","Routing and switching","Reliable internal connectivity beneath the security layer.",["Cisco networking (CCNA)","Cisco ACI, SD-WAN and ISE","VLANs, EIGRP and OSPF","WAN and LAN"]],
+["Data center","Where the workloads live","Infrastructure build-out, migration and daily operations.",["Data center operations and migrations","Efficient IP (DNS, DHCP, IPAM)","ServiceNow incidents and workflows","SolarWinds monitoring, Splunk SIEM"]]];
+// path
+var ns="http://www.w3.org/2000/svg",N=$("nodes"),pos=[],sel=-1;
+function el(t,a,p){var e=document.createElementNS(ns,t);for(var k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e}
+STAGES.forEach(function(s,i){var x=70+i*160;pos.push(x);var g=el("g",{"class":"n",tabindex:0,role:"button","aria-label":s[0]},N);
+el("rect",{x:x-64,y:50,width:128,height:50},g);var w=s[0].split(" / ");
+if(s[0]==="Palo Alto firewall"){el("text",{x:x,y:72},g).textContent="Palo Alto";el("text",{x:x,y:88},g).textContent="firewall"}else if(w.length>1){el("text",{x:x,y:72},g).textContent=w[0];el("text",{x:x,y:88},g).textContent=w[1]}else el("text",{x:x,y:80},g).textContent=s[0];
+g.onclick=function(){pick(i)};g.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();pick(i)}}});
+function pick(i){sel=i;[].forEach.call(N.children,function(g,j){g.classList.toggle("on",j===i)});var s=STAGES[i],h="<b>"+s[0]+"</b> · "+s[1]+"<br>"+s[2]+"<ul>";s[3].forEach(function(t){h+="<li>"+t+"</li>"});$("info").innerHTML=h+"</ul>"}
+pick(2);
+var pk=$("pk"),P=[0,1,2].map(function(i){return el("circle",{r:4,cy:75,cx:70,"class":"pk"},pk)}),t0=performance.now();
+(function f(t){if(!RM){P.forEach(function(c,i){var p=(((t-t0)/5200)+i/3)%1;c.setAttribute("cx",70+p*640);var near=pos.some(function(x){return Math.abs(x-(70+p*640))<8});c.setAttribute("r",near?6:4)})}requestAnimationFrame(f)})(t0);
+// skills
+["Enterprise security risk management","NIST and CIS controls","IAM and PAM","Splunk SIEM","Vulnerability management (Tenable)","Service hardening","Firewall rule reconciliation","Palo Alto","FortiGate","Cisco firewalls","Zscaler ZIA and ZPA","Zero Trust","Multi-cloud security","Cisco ACI","SD-WAN","Cisco ISE","Routing and switching","Security automation","ServiceNow","SolarWinds","GRC and audit readiness"].forEach(function(s){var e=document.createElement("span");e.textContent=s;$("tags").appendChild(e)});
+// terminal
+var out=$("out");
+function say(t,c){var d=document.createElement("div");if(c)d.className=c;d.textContent=t;out.appendChild(d);out.scrollTop=out.scrollHeight}
+var C={
+help:function(){say("Available commands:","k");say("  whoami       who I am");say("  skills       core skills");say("  certs        certifications");say("  experience   career summary");say("  education    degree");say("  contact      how to reach me");say("  clear        clear the screen")},
+whoami:function(){say("Kartheek Sabbavarapu","p");say("Security consultant (risk management) and network security engineer.");say("5.5+ years across TCS, Cognizant and Verizon. Based in Hyderabad, India.")},
+skills:function(){say("Firewalls & access:  Palo Alto, FortiGate, Cisco, Zscaler ZIA/ZPA","c");say("Networking:           Cisco ACI, SD-WAN, ISE, VLANs, EIGRP, OSPF","c");say("Risk & compliance:   NIST, CIS, IAM/PAM, Splunk SIEM, Tenable, GRC","c");say("Operations:          ServiceNow, SolarWinds, incident management","c")},
+certs:function(){["CRISC  Certified in Risk and Information Systems Control","PCNSE  Palo Alto Networks Certified Network Security Engineer","CCNA   Cisco Certified Network Associate (200-301)","SASE   SASE Accreditation","API    API security fundamentals","AI     AI Fundamentals"].forEach(function(l){say("[ok] "+l,"p")})},
+experience:function(){say("2025-now   Verizon     Security consultant, risk management","p");say("2024-2025  Cognizant   Network security engineer and tech lead","p");say("2021-2024  TCS         Network administrator","p")},
+education:function(){say("BCA, Aditya Degree College (Andhra University), 2018-2021")},
+contact:function(){say("email:    karthik95054@gmail.com","p");say("linkedin: linkedin.com/in/kartheeksabbavarapu-28a9891b5","p")},
+clear:function(){out.innerHTML=""}};
+function run(v){v=v.trim().toLowerCase();if(!v)return;var d=document.createElement("div");d.className="m";d.textContent="$ "+v;out.appendChild(d);
+if(C[v])C[v]();else{say("command not found: "+v+". Type help to see what is available.","k")}out.scrollTop=out.scrollHeight}
+$("f").onsubmit=function(e){e.preventDefault();var i=$("cmd");run(i.value);i.value=""};
+["help","whoami","skills","certs","experience","contact"].forEach(function(c){var b=document.createElement("button");b.type="button";b.textContent=c;b.onclick=function(){run(c)};$("quick").appendChild(b)});
+// boot sequence
+var boot=[["$ whoami","m"],["Kartheek Sabbavarapu, security consultant and network security engineer","p"],["$ status","m"],["Open to opportunities. 5.5+ years. CRISC, PCNSE and CCNA certified.","p"],["Type help, or use the buttons below.","k"]];
+if(RM){boot.forEach(function(b){say(b[0],b[1])})}else{var i=0;(function n(){if(i<boot.length){say(boot[i][0],boot[i][1]);i++;setTimeout(n,520)}})()}
+// effects
+var CHS="01#$%&@<>/{}[]";
+function scr(e){var t=e.textContent,i=0;(function f(){e.textContent=t.split("").map(function(c,k){return k<i||c===" "?c:CHS[Math.floor(Math.random()*CHS.length)]}).join("");if(i++<t.length)setTimeout(f,30);else e.textContent=t})()}
+if(!RM&&"IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){var e=en.target;if(e.tagName==="H2")scr(e);else e.classList.add("in");io.unobserve(e)}})},{threshold:.2});[].forEach.call(document.querySelectorAll("h2,.job,.cred,.path"),function(e){if(e.tagName!=="H2")e.classList.add("rv");io.observe(e)})}
+if(!RM&&matchMedia("(hover:hover)").matches)addEventListener("pointermove",function(e){$("glow").style.transform="translate("+e.clientX+"px,"+e.clientY+"px)"});
+// footer
+$("yr").textContent=new Date().getFullYear();$("upd").textContent=new Date().toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});
+var BG="4,8,6",RC="#39ff88";
+function pal(n){var r=document.documentElement;if(n==="matrix")r.removeAttribute("data-pal");else r.setAttribute("data-pal",n);var s=getComputedStyle(r);BG=s.getPropertyValue("--bgrgb").trim();RC=s.getPropertyValue("--rain").trim();[].forEach.call(document.querySelectorAll(".pal button"),function(b){b.setAttribute("aria-pressed",String(b.dataset.p===n))});try{localStorage.setItem("pal",n)}catch(e){}}
+[].forEach.call(document.querySelectorAll(".pal button"),function(b){b.onclick=function(){pal(b.dataset.p)}});
+var sp=null;try{sp=localStorage.getItem("pal")}catch(e){}pal(sp||"ice");
+// rain
+var cv=$("rain"),x=cv.getContext("2d"),W,H,cols,drops,ch="01アイウエオカキクサシスセソタチ{}<>/#$%";
+function size(){W=cv.width=innerWidth;H=cv.height=innerHeight;cols=Math.floor(W/16);drops=[];for(var i=0;i<cols;i++)drops.push(Math.random()*H/16)}
+size();addEventListener("resize",size);
+function rain(){x.fillStyle="rgba("+BG+",.12)";x.fillRect(0,0,W,H);x.fillStyle=RC;x.font="14px JetBrains Mono,monospace";
+for(var i=0;i<cols;i++){x.fillText(ch[Math.floor(Math.random()*ch.length)],i*16,drops[i]*16);if(drops[i]*16>H&&Math.random()>.975)drops[i]=0;drops[i]+=.6}}
+if(RM){x.fillStyle="#040806";x.fillRect(0,0,W,H)}else setInterval(rain,60);
+})();
+</script>
+</body>
+</html>
